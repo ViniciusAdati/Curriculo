@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  background-color: #525659;
+  font-family: "Roboto", sans-serif;
+  color: #222;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  padding: 30px 0;
+}
+
+.resume-container {
+  background-color: white;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  margin: 0 auto;
+  position: relative;
+}
+
+h1 {
+  color: #2c4a6b;
+  text-transform: uppercase;
+  font-size: 26pt;
+  font-weight: 700;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #2c4a6b;
+  text-transform: uppercase;
+  font-size: 14pt;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+}
+
+h3 {
+  color: #000;
+  font-size: 12pt;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  font-size: 10.5pt;
+  color: #444;
+  font-weight: 500;
+}
+
+.contact-item i {
+  color: #2c4a6b;
+  width: 25px;
+  margin-right: 5px;
+  font-size: 12pt;
+  text-align: center;
+}
+
+p,
+li {
+  font-size: 10.5pt;
+}
+
+.justified-text {
+  text-align: justify;
+  color: #333;
+  font-weight: 400;
+}
+
+.education-item,
+.experience-item {
+  margin-bottom: 18px;
+}
+
+.institution,
+.date {
+  color: #555;
+  font-weight: 500;
+  font-size: 10pt;
+}
+
+.skills-list {
+  list-style: none;
+}
+
+.skills-list li {
+  color: #333;
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background-color: white;
+    padding: 0;
+    display: block;
+  }
+
+  .resume-container {
+    width: 100%;
+    min-height: auto;
+    box-shadow: none;
+    margin: 0;
+    padding: 20mm;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.spacing-top {
+  margin-top: 10px;
+}
+
+.experience-desc {
+  margin-top: 8px;
+  padding-left: 20px;
+  color: #333;
+}
+
+.experience-desc li {
+  margin-bottom: 4px;
+  font-weight: 400;
+  text-align: justify;
+}
+
+.skills-list strong {
+  color: #2c4a6b;
+  font-weight: 600;
+}
