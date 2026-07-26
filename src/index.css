@@ -104,6 +104,10 @@ li {
   font-size: 10pt;
 }
 
+.date {
+  font-style: italic;
+}
+
 .skills-list {
   list-style: none;
 }
@@ -159,4 +163,11 @@ li {
 .skills-list strong {
   color: #2c4a6b;
   font-weight: 600;
+}
+
+.availability-note {
+  font-size: 9.5pt;
+  color: #444;
+  margin-top: 4px;
+  font-weight: 500;
 }
