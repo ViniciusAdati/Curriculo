@@ -12,3 +12,19 @@ Minha especialidade é atuar de ponta a ponta: desde integrações de hardware (
 * **TypeScript:** Tipagem estática para maior segurança do código.
 * **Vite:** Ferramenta de build e servidor de desenvolvimento ultrarrápido.
 * **CSS3 (Print Media Queries):** Estilização focada em manter a formatação perfeita tanto na web quanto na geração de arquivos PDF.
+
+## 📁 Estrutura
+```
+src/App.tsx    # conteúdo do currículo (contato, resumo, experiência, formação, habilidades)
+src/index.css  # layout da página e regras de impressão em A4
+```
+
+## ▶️ Como rodar
+```bash
+npm install
+npm run dev     # abre o currículo no navegador
+npm run build   # gera a versão estática em dist/
+```
+
+## 🖨️ Como gerar o PDF
+Com a página aberta, use **Ctrl+P** → "Salvar como PDF". As regras de impressão do CSS mantêm o formato A4.
